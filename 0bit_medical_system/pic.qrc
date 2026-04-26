@@ -1,0 +1,17 @@
+<RCC>
+    <qresource prefix="/pic">
+        <file>pic/blue.jpg</file>
+        <file>pic/docpat.jpg</file>
+        <file>pic/doctorpatient.jpg</file>
+        <file>pic/hospital.jpg</file>
+    </qresource>
+    <qresource prefix="/">
+        <file>pic/blue1.jpg</file>
+        <file>pic/doctor.jpg</file>
+        <file>pic/patient.jpg</file>
+        <file>pic/registerpic.jpg</file>
+        <file>pic/doctorinfo.jpg</file>
+        <file>pic/docinfopic.jpg</file>
+        <file>pic/arrow.png</file>
+    </qresource>
+</RCC>
